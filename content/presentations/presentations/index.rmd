@@ -10,6 +10,16 @@ output: html_document
 
 |            |                                                                                              |
 |:-----------|:---------------------------------------------------------------------------------------------|
+|11/2025     | **3rd Annual Meeting of the 3R-Competence Network NRW, 27-28/11/2025, Kasteel Bloemendal Vaals, The Netherlands** | 
+|            | Lutscher S, **Spineli LM**, Goral L, Bleich A, Talbot S. *Refining Humane-Endpoint Identification with ARIMA Forecasting.*|
+|11/2025     | **European Midwifery Homecoming 2025, 14/11/2025, Hannover Medical School, Hannover, Germany** | 
+|            | Gehling H, **Spineli LM**, Edmonds JK, Zinsser LA, Gross MM. *The onset of labour in first-time mothers—a prospective cohort study.*|
+|11/2025     | **European Midwifery Homecoming 2025, 14/11/2025, Hannover Medical School, Hannover, Germany** | 
+|            | Marraffa T, **Spineli LM**, Sibbertsen P, Gross MM. *Inter-Institutional Variations during Childbirth: Distribution and Duration of Labour of Women giving Birth at Term with a Singleton in Vertex Presentation.* (poster) |
+|11/2025     | **European Midwifery Homecoming 2025, 14/11/2025, Hannover Medical School, Hannover, Germany** | 
+|            | Hallet AC, Bradford BF, **Spineli LM**, Loughnan S, Flenady V, Gross MM, Cronin RS. *The association of relational care with maternal mental health during the COVID-19 pandemic in Aotearoa New Zealand – findings from the COCOON global survey.* (poster) |
+|11/2025     | **European Midwifery Homecoming 2025, 14/11/2025, Hannover Medical School, Hannover, Germany** | 
+|            | Celetta E, **Spineli LM**, Avignon V, Gehling H, Gross MM. *An exploratory review on the empirical evaluation of the quality of reporting and analyzing labor duration.* (poster) |
 |11/2025     | **2. TRAIN Omics Tage Niedersachsen 2025. Institut für Humangenetik, Universitätsmedizin Göttingen [(source)](https://www.humangenetik-umg.de/2-train-omics-tage-niedersachsen-2025-jetzt-anmelden/)** | 
 |            | Beitlich JM, Kosch R, Altenbuchinger M, Marschollek M, **Spineli LM**, Zacharias HU. *Using grouping priors to enhance mixed graphical model (MGM) estimation in the presence of highly inter-correlated metabolite/lipoprotein data.* (poster) |
 |10/2025     | **DGMet Annual Meeting 2025 in Hanover. Fraunhofer Institute for Toxicology and Experimental Medicine, Hannover, Germany [(source)](https://dgmet.de/event/save-the-date-dgmet-annual-meeting-2025-in-hanover/)** | 
