@@ -5,4 +5,4 @@ output:
    blogdown::html_page
 ---
 
-<iframe height="100%" width="100%" frameborder="no" src="https://loukiaspineli.shinyapps.io/Shiny-systematic-reviews-midwifery/"> </iframe>
+Access the dashboard [here](https://loukiaspineli.shinyapps.io/Shiny-systematic-reviews-midwifery/).
