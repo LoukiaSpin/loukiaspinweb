@@ -1,6 +1,6 @@
 ---
 title: "Loukia Spineli"
-education - qualification:
+education:
   courses:
   - course: Außerplanmäßige Professur
     institution: Hannover Medical School
