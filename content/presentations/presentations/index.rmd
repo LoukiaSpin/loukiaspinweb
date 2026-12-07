@@ -1,6 +1,6 @@
 ---
 title: 'Contributing presentations'
-date: '2025-08-31T00:00:00'
+date: '2026-12-07T00:00:00'
 output: html_document
 ---
 
@@ -10,6 +10,28 @@ output: html_document
 
 |            |                                                                                              |
 |:-----------|:---------------------------------------------------------------------------------------------|
+|09/2026     | **60. Kongress für Allgemeinmedizin und Familienmedizin, 30.09.2026-02.10.2026, Göttingen** | 
+|            | **Spineli LM**, Bludau A, Könneker P, Hallet AC, Manawa-Nougho AC, ten Brinke LK, Gehling H, Gross MM, Zinsser LA. *Die suboptimale methodische Qualität der Nicht-Cochrane-Reviews zu Hyoscinbutylbromid hinsichtlich der Geburtsdauer weckt Zweifel an ihren Schlussfolgerungen.* (poster) [doi: 10.3205/26kgg413](https://series.publisso.de/en/conferences/kgg2026/26kgg413)|
+|09/2026     | **33rd European Association for Osseointegration Congress, 24-26/09/2026, Lisbon** | 
+|            | Mayol M, Bertl K, **Spineli LM**, Heimel P, Stavropoulos A. *Efficacy of an Airflowing in Cleaning Titanium Abutments with Different Angles: A Laboratory Study.* (e-poster) [doi: 10.1111/clr.70167](https://pubmed.ncbi.nlm.nih.gov/42773094/)|
+|09/2026     | **25. Deutscher Kongress für Versorgungsforschung 2026, 23.–25. September 2026, Universitätsklinikum Köln [(source)](https://www.dkvf.de/de/)** | 
+|            | ten Brinke LK, **Spineli LM**, Hallet AC, Loughnan S, Flenady V, Groß MM, Zinßer LA. *Perinatal Grief Intensity Among Bereaved Mothers During the COVID-19 Pandemic in Germany and Austria: Based on Results from the COCOON Cross-Sectional Study.* (poster)|
+|09/2026     | **25th International Normal Labour and Birth Research Conference, 14-16/09/2026, Berlin [(source)](https://nlbc-berlin-2026.de/)** | 
+|            | Hepp R, **Spineli LM**, Gross MM, Zinsser LA. *Higher Perceived Autonomy in Midwifery-Led Antenatal Care: Findings from a German Survey.* (poster)|
+|09/2026     | **25th International Normal Labour and Birth Research Conference, 14-16/09/2026, Berlin [(source)](https://nlbc-berlin-2026.de/)** | 
+|            | **Spineli LM**, Hallet AC, Gross MM, Zinsser LA. *A case study on hyoscine butylbromide revealed that systematic reviews on labour duration do not align with recent advances in meta-analysis.* (poster)|
+|09/2026     | **25th International Normal Labour and Birth Research Conference, 14-16/09/2026, Berlin [(source)](https://nlbc-berlin-2026.de/)** | 
+|            | Hallet AC, **Spineli LM**, Loughnan S, Flenady V, Lange B, Groß MM. *Restrictions on labour companions during the COVID-19 pandemic in Germany and their association with maternal mental health outcomes – an analysis based on data from the COCOON survey.* (poster)|
+|09/2026     | **25th International Normal Labour and Birth Research Conference, 14-16/09/2026, Berlin [(source)](https://nlbc-berlin-2026.de/)** | 
+|            | Marraffa T, **Spineli LM**, Sibbertsen P, Groß MM. *Inter-institutional variation as a key indicator for improving the quality of care for childbearing women. Dispersion of different onsets and modes of birth, as well as birth durations.*|
+|05/2026     | **8. Internationale Konferenz der Deutschen Gesellschaft für Hebammenwissenschaft (DGHWi), 4.–5. Mai 2026, Leipzig** | 
+|            | Portz S, **Spineli LM**, Gross MM. *Attitudes towards VBAC among German midwives and obstetricians: Insights from the first application of the HCAV-scale.* [doi: 10.1007/s44476-026-00039-3](https://link.springer.com/article/10.1007/s44476-026-00039-3)|
+|05/2026     | **8. Internationale Konferenz der Deutschen Gesellschaft für Hebammenwissenschaft (DGHWi), 4.–5. Mai 2026, Leipzig** | 
+|            | Hallet AC, Bradford BB, Loughnan S, Flenady V, Gross MM, Cronin RS, **Spineli LM**. *The advantages of quantile regression in midwifery research – an example with data from the COCOON survey.* (poster) [doi: 10.1007/s44476-026-00039-3](https://link.springer.com/article/10.1007/s44476-026-00039-3)|
+|05/2026     | **8. Internationale Konferenz der Deutschen Gesellschaft für Hebammenwissenschaft (DGHWi), 4.–5. Mai 2026, Leipzig** | 
+|            | ten Brinke L, **Spineli LM**, Hallet AC, Loughnan S, Flenady V, Gross MM, Zinsser LA. *Perinatal grief intensity of bereaved mothers during the COVID-19 pandemic in Germany and Austria: based on results from the cross-sectional study COCOON.* (poster) [doi: 10.1007/s44476-026-00039-3](https://link.springer.com/article/10.1007/s44476-026-00039-3)|
+|05/2026     | **8. Internationale Konferenz der Deutschen Gesellschaft für Hebammenwissenschaft (DGHWi), Leipzig, 4.–5. Mai 2026** | 
+|            | Laile SM, **Spineli LM**, Gross MM, Zinsser LA. *Midwives’ knowledge and practice of informed consent for vaginal examinations in intrapartum hospital care in Germany: A cross-sectional study.* (poster) [doi: 10.1007/s44476-026-00039-3](https://link.springer.com/article/10.1007/s44476-026-00039-3)|
 |11/2025     | **3rd Annual Meeting of the 3R-Competence Network NRW, 27-28/11/2025, Kasteel Bloemendal Vaals, The Netherlands** | 
 |            | Lutscher S, **Spineli LM**, Goral L, Bleich A, Talbot S. *Refining Humane-Endpoint Identification with ARIMA Forecasting.*|
 |11/2025     | **European Midwifery Homecoming 2025, 14/11/2025, Hannover Medical School, Hannover, Germany** | 

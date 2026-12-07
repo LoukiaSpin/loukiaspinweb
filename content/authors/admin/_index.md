@@ -1,7 +1,10 @@
 ---
 title: "Loukia Spineli"
-education:
+education - qualification:
   courses:
+  - course: Außerplanmäßige Professur
+    institution: Hannover Medical School
+    year: 2026
   - course: Habilitation in Evidence Synthesis in Healthcare
     institution: Hannover Medical School
     year: 2021

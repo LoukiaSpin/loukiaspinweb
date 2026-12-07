@@ -1,6 +1,6 @@
 ---
 title: 'Publication list'
-date: '2026-03-28T00:00:00'
+date: '2026-12-07T00:00:00'
 output: 
    blogdown::html_page
 ---
@@ -10,13 +10,22 @@ output:
 ### Peer-reviewed articles 
 
 <div style="text-align: justify">
-<font size="4">Hallet A, Oblasser C, **Spineli LM**, Groß MM. Transition from independent midwifery care to Early Prevention Network Services in Germany – A cross-sectional survey. *BMC Health Serv Res* 2026. doi: 10.1186/s12913-026-14414-4
+<font size="4">**Spineli LM**, Bludau A, Könneker P, Hallet AC, Manawa Nougho AC, Ten Brinke LK, Gehling H, Gross MM, Zinsser LA. The suboptimal methodological quality of non-Cochrane reviews on hyoscine butylbromide to shorten labor duration raises concerns about their conclusions: a meta-research study. *J Clin Epidemiol* 2026; 197:112355.
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/42264201/)</font>
+
+<font size="4">Adam JP, **Spineli LM**, Winther HB, Bültmann E. Measurement of head circumference in pediatric MRI: validation of different manual measurement methods and establishment of an automated alternative using image segmentation. *Front Neurosci* 2026; 20:1822095.
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/42368201/)</font>
+
+<font size="4">Laile S, **Spineli LM**, Gross MM, Zinsser LA. Midwives’ knowledge and practice of informed consent for vaginal examinations in intrapartum hospital care in Germany: A cross-sectional survey. *Midwifery* 2026; 159:104836. 
+[PubMed](https://pubmed.ncbi.nlm.nih.gov/42107901/)</font>
+
+<font size="4">Hallet A, Oblasser C, **Spineli LM**, Groß MM. Transition from independent midwifery care to Early Prevention Network Services in Germany – A cross-sectional survey. *BMC Health Serv Res* 2026; 26(1):493. doi: 10.1186/s12913-026-14414-4
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/41877134/)</font>
 
 <font size="4">**Spineli LM**. Inconsistency was more prevalent than reported: an empirical study of 57 networks with multiple treatments using the node-splitting approach and a novel interpretation index. *Syst Rev* 2025; 14(1):240. 
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/41316461/)</font>
 
-<font size="4">**Spineli LM**. The AMSTAR 2 publication lacks explicit instructions on how to assess the appropriateness of statistical methods (item 11) and publication bias (item 15), and does not reflect advances in meta-analysis. *J Clin Epidemiol* 2025; 188:111988. Epub ahead of print. 
+<font size="4">**Spineli LM**. The AMSTAR 2 publication lacks explicit instructions on how to assess the appropriateness of statistical methods (item 11) and publication bias (item 15), and does not reflect advances in meta-analysis. *J Clin Epidemiol* 2025; 188:111988. 
 [PubMed](https://pubmed.ncbi.nlm.nih.gov/41005461/)</font>
 
 <font size="4">**Spineli LM**, García-Sierra AM, Yepes-Nuñez JJ. A database to initiate methodological advances in the evaluation of transitivity assumption in network meta-analysis: qualitative features and limitations of the tracenma R package. *BMC Med Res Methodol* 2025; 25(1):183. 
@@ -145,7 +154,7 @@ output:
 <font size="4">Cipriani A, Barbui C, Salanti G, Rendell J, Brown R, Stockton S, Purgato M, **Spineli LM**, Goodwin GM, Geddes JR. Comparative efficacy and acceptability of antimanic drugs in acute mania: a multiple-treatments meta-analysis. *Lancet* 2011; 378(9799):1306-15. [PubMed](https://pubmed.ncbi.nlm.nih.gov/21851976/)</font>
 </div>
 
-### Editorials 
+### Editorials and Perspectives
 
 <div style="text-align: justify">
 <font size="4">Tu YK, Pandis N, **Spineli LM**. Individual patient data meta-analysis: An example. *Am J Orthod Dentofacial Orthop* 2023; 166(6):619-623. [PubMed](https://pubmed.ncbi.nlm.nih.gov/39577981/)</font> 
@@ -190,7 +199,7 @@ output:
 
 <font size="4">**Spineli LM**, Pandis N. Meta-analysis: Random-effects model. *Am J Orthod Dentofacial Orthop* 2020; 157(2):280-282. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32005481/)</font> 
 
-<font size="4">**Spineli LM**, Pandis N. Meta-analysis: Fixed-effect model. *Am J Orthod Dentofacial Orthop* 2020; 157(1):134-137. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31901272/)</font> 
+<font size="4">**Spineli LM**, Pandis N. Meta-analysis: Fixed-effect model. *Am J Orthod Dentofacial Orthop* 2020; 157(1):134-137. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31901272/)</font>
 
 <font size="4">Pandis N, **Spineli LM**. Die Netzwerk-Metaanalyse in der Kieferorthopädie: Die nächste Ebene der Evidenzsynthese? *Inf Orthod Kieferorthop* 2015; 47(1):57-59. [Thieme](https://www.thieme-connect.com/products/ejournals/abstract/10.1055/s-0035-1548755)</font> 
 
@@ -214,5 +223,11 @@ output:
 <div style="text-align: justify">
 <font size="4">**Spineli LM**. tracenma: Database for Developing Transitivity Methodology in Network Meta-Analysis. R package version 0.1.1. 2025. https://CRAN.R-project.org/package=tracenma [creator and maintainer]. GitHub development version in https://github.com/LoukiaSpin/tracenma</font> 
 
-<font size="4">**Spineli LM**. Rnmamod: Bayesian Network Meta-Analysis with Missing Participants. R package version 0.4.0. 2024. https://CRAN.R-project.org/package=rnmamod [creator and maintainer]. GitHub development version in https://github.com/LoukiaSpin/rnmamod</font> 
+<font size="4">**Spineli LM**. Rnmamod: Bayesian Network Meta-Analysis with Missing Participants. R package version 0.5.1. 2026. https://CRAN.R-project.org/package=rnmamod [creator and maintainer]. GitHub development version in https://github.com/LoukiaSpin/rnmamod</font> 
+</div>
+
+### Dashboard R Shiny
+
+<div style="text-align: justify">
+<font size="4">**Spineli LM**. Research Fingerprint: Systematic reviews on hyoscine butylbromide for labour duration. 2026 [ShinyApps](https://loukiaspineli.shinyapps.io/Shiny-systematic-reviews-midwifery/)</font> 
 </div>
